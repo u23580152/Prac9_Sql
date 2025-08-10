@@ -1,0 +1,16 @@
+create database SocialClub_DB;
+go
+
+use SocialClub_DB;
+go
+
+create table Membership
+(
+id int identity(1,1),
+MemberName varchar(50),
+ClubName varchar(50),
+Age int,
+Fee decimal(10,2)
+);
+
+select * from Membership
